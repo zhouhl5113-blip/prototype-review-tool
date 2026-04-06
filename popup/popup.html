@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>原型评审工具</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <div class="header">
+      <h1>🦞 原型评审工具</h1>
+      <p class="subtitle">Prototype Review Tool</p>
+    </div>
+    
+    <!-- Mode Toggle -->
+    <div class="mode-section">
+      <div class="mode-toggle">
+        <label class="mode-option">
+          <input type="radio" name="mode" value="view" checked>
+          <span class="mode-label">📖 浏览模式</span>
+        </label>
+        <label class="mode-option">
+          <input type="radio" name="mode" value="edit">
+          <span class="mode-label">✏️ 编辑模式</span>
+        </label>
+      </div>
+    </div>
+    
+    <!-- Stats -->
+    <div class="stats-section">
+      <h2>📊 统计信息</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-value" id="comments-count">0</span>
+          <span class="stat-label">评论</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="modifications-count">0</span>
+          <span class="stat-label">修改</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Actions -->
+    <div class="actions-section">
+      <h2>💾 数据管理</h2>
+      <div class="action-buttons">
+        <button id="export-btn" class="action-btn">
+          <span class="btn-icon">📤</span>
+          <span>导出数据</span>
+        </button>
+        <button id="import-btn" class="action-btn">
+          <span class="btn-icon">📥</span>
+          <span>导入数据</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-item">
+        <span>⚙️ 设置</span>
+      </div>
+      <div class="footer-item">
+        <span>❓ 关于</span>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
